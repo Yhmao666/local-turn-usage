@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "currency": "CNY",
+  "unit": 1000000,
+  "default": { "input": 2, "cacheRead": 0.2, "cacheWrite": 2, "output": 3 },
+  "models": {
+    "deepseek-account/deepseek-flash": { "input": 2, "cacheRead": 0.2, "cacheWrite": 2, "output": 3 }
+  }
+}

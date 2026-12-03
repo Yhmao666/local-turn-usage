@@ -1,0 +1,45 @@
+{
+  "name": "local-turn-usage",
+  "version": "0.1.1",
+  "private": true,
+  "description": "dsh-go plugin: per-turn token usage and estimated cost, plus a tool-behaviour audit panel",
+  "keywords": ["dsh-go", "dsh-go-plugin", "token-usage", "cost", "audit"],
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "每轮用量", "en": "Turn usage" },
+    "icon": "coin",
+    "contributes": {
+      "composer.strip": [
+        { "id": "usage-line", "icon": "coin", "text": "本轮用量", "panel": "usage" }
+      ],
+      "turn.note": [
+        { "id": "usage-note" }
+      ],
+      "panels": [
+        {
+          "id": "usage",
+          "title": "每轮用量",
+          "icon": "chart",
+          "placement": ["chat.panel", "session.tab", "features"]
+        },
+        {
+          "id": "audit",
+          "title": "工具审计",
+          "icon": "bug",
+          "placement": ["chat.panel", "session.tab", "features"]
+        }
+      ]
+    }
+  }
+}
